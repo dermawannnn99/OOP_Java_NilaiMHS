@@ -1,0 +1,9 @@
+public class mahasiswaAksi {
+    public static void main(String[] args) {
+        Mahasiswa mhs = new Mahasiswa();
+
+        mhs.membaca();
+        mhs.mencontek();
+        mhs.modifikasi();
+    }
+}
